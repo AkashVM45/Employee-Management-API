@@ -1,4 +1,4 @@
-# Employee Management System - Backend API
+# Employee Management  API
 
 ## Overview
 
@@ -30,11 +30,11 @@ To get a local copy up and running, follow these simple steps.
 1. **Clone the repository**
 
    ```sh
-   git clone https://github.com/elgazimohamed/Employee-Management-System-Backend.git
+   https://github.com/AkashVM45/Employee-Management-API.git
 3. **Navigate to the project directory**
 
    ```sh
-   cd Employee-Management-System-Backend
+   cd Employee-Management-API
 5. **Install dependencies**
 
    ```sh
